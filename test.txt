@@ -1,0 +1,28 @@
+Literature review,
+ACM computing surveys - Computing professionals - only literature review'
+
+Precision -- Precision is how many it takes correct from how much it gets
+Recall -- Recall is how it should get out of correct that has to be
+
+Give theme, classification, and taxonomy, topics, sementic relationship, typofunvtionlity, ) to chatgpt. take all 1 label description
+time fix effect in bug fixing
+explanable AI - create an algorithm
+
+
+
+
+
+Customer
+purchase history
+seasons
+region/country
+Gender
+Chatbots & virtual assistants
+AGE
+
+Seller
+Demand forecasting 📦
+
+Predicts which products will sell more
+
+Reduces out-of-stock and over-stock issues
